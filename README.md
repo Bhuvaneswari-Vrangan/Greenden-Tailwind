@@ -1,1 +1,1 @@
-# Greenden-Tailwind
+Welcome to my Udemy website!!  Developed a Udemy-inspired online learning webpage using HTML and CSS. The project includes a navigation bar, search section, course categories, course cards, images, and a structured user-friendly layout. HTML was used to create the webpage structure, while CSS was used for styling, spacing, colors, fonts, and responsive layout. This project helped me strengthen my skills in front-end web development, HTML, CSS, Flexbox, and webpage design.    Thank You for visiting my website
